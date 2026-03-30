@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حلويات الأفراح بادي — سطيف | حلويات جزائرية تقليدية</title>
+<meta name="description" content="حلويات الأفراح بادي - أفضل الحلويات الجزائرية التقليدية في سطيف. بقلاوة، مقروط اللوز، وأكثر. توصيل سريع وأسعار منافسة.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  background: #f5f1ed;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* ── HERO SECTION ── */
+.hero {
+  height: 100vh;
+  min-height: 700px;
+  background: linear-gradient(135deg, rgba(42, 20, 32, 0.75) 0%, rgba(42, 20, 32, 0.85) 50%, rgba(60, 31, 45, 0.8) 100%), url('https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/MLUsKqzDCAMhQeHA.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* تأثير ضوئي أنيق - إضاءة شعاعية */
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(ellipse at center, rgba(212, 165, 116, 0.3) 0%, rgba(212, 165, 116, 0.1) 30%, transparent 70%);
+  pointer-events: none;
+  animation: glow 8s ease-in-out infinite;
+}
+
+@keyframes glow {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 1; }
+}
+
+/* تأثير إضاءة ثانوي */
+.hero::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(212, 165, 116, 0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-content {
+  z-index: 2;
+  animation: fadeInUp 1.5s ease-out;
+  max-width: 900px;
+  padding: 2rem;
+}
+
+@keyframes fadeInUp {
+  from { 
+    opacity: 0; 
+    transform: translateY(40px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+.hero-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 5rem;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+  color: #fff;
+  text-shadow: 0 0 30px rgba(212, 165, 116, 0.8), 0 0 60px rgba(212, 165, 116, 0.4);
+  letter-spacing: 3px;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: #d4a574;
+  margin-bottom: 0.5rem;
+  letter-spacing: 4px;
+  font-weight: 700;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.hero-tagline {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-bottom: 0.5rem;
+  letter-spacing: 2px;
+}
+
+.hero-address {
+  font-size: 0.95rem;
+  color: #d4a574;
+  margin-bottom: 2.5rem;
+  font-weight: 600;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.hero-nav {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.hero-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 8px 15px;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.hero-nav a:hover {
+  color: #d4a574;
+  border-bottom: 2px solid #d4a574;
+}
+
+.hero-cta {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 1.1rem 2.5rem;
+  border: 2px solid #d4a574;
+  background: rgba(212, 165, 116, 0.1);
+  color: #d4a574;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: 50px;
+  transition: all 0.4s ease;
+  font-family: 'Tajawal', sans-serif;
+  box-shadow: 0 0 20px rgba(212, 165, 116, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.btn:hover {
+  background: #d4a574;
+  color: #3d1f2d;
+  box-shadow: 0 0 30px rgba(212, 165, 116, 0.6);
+  transform: translateY(-4px);
+}
+
+.btn-primary {
+  background: #d4a574;
+  color: #3d1f2d;
+  border-color: #d4a574;
+}
+
+.btn-primary:hover {
+  background: #e8c9a8;
+  border-color: #e8c9a8;
+}
+
+/* ── SECTION HEADER ── */
+.section-header {
+  text-align: center;
+  margin: 5rem 0 3rem;
+  padding: 0 2rem;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  color: #3d1f2d;
+  margin-bottom: 0.8rem;
+}
+
+.section-subtitle {
+  color: #d4a574;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* ── ABOUT SECTION ── */
+.about-section {
+  background: white;
+  padding: 6rem 2rem;
+}
+
+.about-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.about-text h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: #3d1f2d;
+  margin-bottom: 1.5rem;
+}
+
+.about-text p {
+  color: #555;
+  line-height: 2;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.about-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.about-images img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.about-images img:hover {
+  transform: scale(1.05);
+}
+
+/* ── PRODUCTS SECTION ── */
+.products-section {
+  padding: 6rem 2rem;
+  background: #f5f1ed;
+}
+
+.products-container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+}
+
+.product-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: all 0.4s ease;
+  border: 1px solid #eee;
+}
+
+.product-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+.product-image {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  background: #e8d4b8;
+}
+
+.product-info {
+  padding: 2rem;
+}
+
+.product-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  color: #3d1f2d;
+  margin-bottom: 0.8rem;
+}
+
+.product-desc {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.product-price {
+  font-size: 1.5rem;
+  color: #d4a574;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.product-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.product-actions a {
+  flex: 1;
+  padding: 0.9rem;
+  background: #3d1f2d;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.product-actions a:hover {
+  background: #d4a574;
+  color: #3d1f2d;
+}
+
+/* ── GALLERY SECTION ── */
+.gallery-section {
+  background: linear-gradient(135deg, #3d1f2d 0%, #2a1420 100%);
+  padding: 6rem 2rem;
+}
+
+.gallery-title {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  color: #d4a574;
+  margin-bottom: 3rem;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.gallery-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-item {
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.15) rotate(2deg);
+}
+
+/* ── CONTACT SECTION ── */
+.contact-section {
+  background: white;
+  padding: 6rem 2rem;
+}
+
+.contact-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #f5f1ed 0%, #fff 100%);
+  padding: 4rem;
+  border-radius: 20px;
+  box-shadow: 0 15px 50px rgba(0,0,0,0.08);
+  text-align: center;
+  border: 2px solid #d4a574;
+}
+
+.contact-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem;
+  color: #3d1f2d;
+  margin-bottom: 2.5rem;
+}
+
+.contact-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.contact-label {
+  color: #d4a574;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.contact-link {
+  color: #333;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+  font-size: 1.05rem;
+}
+
+.contact-link:hover {
+  color: #d4a574;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: linear-gradient(135deg, #3d1f2d 0%, #2a1420 100%);
+  color: white;
+  padding: 4rem 2rem 2rem;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+  text-align: right;
+}
+
+.footer-section h3 {
+  color: #d4a574;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.footer-section p, .footer-section a {
+  color: #ccc;
+  text-decoration: none;
+  line-height: 2;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.footer-section a:hover {
+  color: #d4a574;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer-socials a {
+  color: #d4a574;
+  text-decoration: none;
+  font-size: 1.3rem;
+  font-weight: 700;
+  transition: all 0.3s;
+  padding: 0.5rem 1rem;
+  border: 2px solid #d4a574;
+  border-radius: 50px;
+}
+
+.footer-socials a:hover {
+  background: #d4a574;
+  color: #3d1f2d;
+  transform: scale(1.1);
+}
+
+.footer-divider {
+  border-top: 1px solid rgba(212, 165, 116, 0.3);
+  padding-top: 2rem;
+  margin-top: 2rem;
+}
+
+.footer-copy {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .hero-logo { 
+    font-size: 3.5rem; 
+  }
+  
+  .hero-nav {
+    gap: 1.5rem;
+  }
+  
+  .about-container { 
+    grid-template-columns: 1fr; 
+  }
+  
+  .contact-info { 
+    grid-template-columns: 1fr; 
+  }
+  
+  .contact-container { 
+    padding: 2rem; 
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+  
+  .footer-info {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ── HERO SECTION ── -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-logo">Badi</div>
+    <div class="hero-subtitle">حلويات الأفراح</div>
+    <div class="hero-tagline">منذ سنوات من الإتقان والجودة</div>
+    <div class="hero-address">📍 Avenue Zaabet Ramdane, Sétif, Algeria, 19000</div>
+    
+    <nav class="hero-nav">
+      <a href="#about">عن المحل</a>
+      <a href="#products">المنتجات</a>
+      <a href="#gallery">معرض الصور</a>
+      <a href="#contact">التواصل</a>
+    </nav>
+
+    <div class="hero-cta">
+      <a href="tel:+213550750684" class="btn">☎️ اتصل بنا</a>
+      <a href="https://wa.me/213550750684?text=السلام عليكم، أريد الاستفسار عن حلويات الأفراح" class="btn btn-primary">💬 واتساب</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT SECTION ── -->
+<section class="about-section" id="about">
+  <div class="about-container">
+    <div class="about-text">
+      <h3>أصالة المذاق في قلب سطيف</h3>
+      <p>نحن في حلويات الأفراح بادي، نفخر بتقديم أجود أنواع الحلويات الجزائرية التقليدية التي تجمع بين عبق الماضي ولمسة الحاضر. كل قطعة ننتجها هي حكاية إتقان، تُصنع يدوياً بأفضل المكونات الطبيعية لتزيين موائد أفراحكم ومناسباتكم السعيدة.</p>
+      <p>منذ سنوات ونحن نخدم زبائننا في ولاية سطيف وما جاورها، ملتزمين بأعلى معايير الجودة والنظافة، لضمان تجربة تذوق لا تُنسى. موقعنا على Avenue Zaabet Ramdane يسهل الوصول إليه للجميع.</p>
+    </div>
+    <div class="about-images">
+      <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/UahAoQqdDxSsmsRy.jpg" alt="بقلاوة جزائرية">
+      <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/YkZqkCxTRkApOvqI.jpg" alt="مقروط اللوز">
+    </div>
+  </div>
+</section>
+
+<!-- ── PRODUCTS SECTION ── -->
+<section class="products-section" id="products">
+  <div class="section-header">
+    <h2 class="section-title">قائمة حلوياتنا</h2>
+    <p class="section-subtitle">تشكيلة مختارة من أرقى الحلويات التقليدية الجزائرية</p>
+  </div>
+
+  <div class="products-container">
+    <div class="products-grid">
+      <!-- البقلاوة -->
+      <div class="product-card">
+        <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/UahAoQqdDxSsmsRy.jpg" alt="البقلاوة" class="product-image">
+        <div class="product-info">
+          <h4 class="product-name">البقلاوة التقليدية</h4>
+          <p class="product-desc">طبقات فيلو مقرمشة محشوة بأجود أنواع اللوز ومسقية بالعسل الصافي.</p>
+          <div class="product-price">1,500 د.ج / كغ</div>
+          <div class="product-actions">
+            <a href="https://wa.me/213550750684?text=أريد طلب البقلاوة">اطلب الآن</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- مقروط اللوز -->
+      <div class="product-card">
+        <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/YkZqkCxTRkApOvqI.jpg" alt="مقروط اللوز" class="product-image">
+        <div class="product-info">
+          <h4 class="product-name">مقروط اللوز</h4>
+          <p class="product-desc">سلطان الحلويات الجزائرية، يذوب في الفم برائحة ماء الزهر والليمون.</p>
+          <div class="product-price">1,200 د.ج / كغ</div>
+          <div class="product-actions">
+            <a href="https://wa.me/213550750684?text=أريد طلب مقروط اللوز">اطلب الآن</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- تشاراك -->
+      <div class="product-card">
+        <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/LSDchyidSKapNUqv.jpg" alt="تشاراك" class="product-image">
+        <div class="product-info">
+          <h4 class="product-name">تشاراك العريان</h4>
+          <p class="product-desc">هلاليات هشة مزينة باللوز المهرمش، مثالية مع شاي الأصيل.</p>
+          <div class="product-price">1,300 د.ج / كغ</div>
+          <div class="product-actions">
+            <a href="https://wa.me/213550750684?text=أريد طلب تشاراك">اطلب الآن</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- عرايش -->
+      <div class="product-card">
+        <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/oNsqaWrcddigQDVL.jpeg" alt="عرايش" class="product-image">
+        <div class="product-info">
+          <h4 class="product-name">عرايش النقاش</h4>
+          <p class="product-desc">أقراص حلوة محشوة بالتمر والجوز، مغطاة بالسكر الناعم والفستق.</p>
+          <div class="product-price">1,100 د.ج / كغ</div>
+          <div class="product-actions">
+            <a href="https://wa.me/213550750684?text=أريد طلب عرايش النقاش">اطلب الآن</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- الدزيريات -->
+      <div class="product-card">
+        <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/IeCAOJkBhGiQCLyW.jpg" alt="دزيريات" class="product-image">
+        <div class="product-info">
+          <h4 class="product-name">الدزيريات</h4>
+          <p class="product-desc">أقراص لذيذة محشوة بالجوز والتمر، مغطاة بالسكر الناعم والبيض.</p>
+          <div class="product-price">1,000 د.ج / كغ</div>
+          <div class="product-actions">
+            <a href="https://wa.me/213550750684?text=أريد طلب الدزيريات">اطلب الآن</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- المشوك -->
+      <div class="product-card">
+        <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/BkFuJEFVpblbncJn.webp" alt="مشوك" class="product-image">
+        <div class="product-info">
+          <h4 class="product-name">المشوك</h4>
+          <p class="product-desc">أقراص مقرمشة محشوة بالجوز والعسل، بشكل مميز وطعم لا يُنسى.</p>
+          <div class="product-price">1,150 د.ج / كغ</div>
+          <div class="product-actions">
+            <a href="https://wa.me/213550750684?text=أريد طلب المشوك">اطلب الآن</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── GALLERY SECTION ── -->
+<section class="gallery-section" id="gallery">
+  <h2 class="gallery-title">من إبداعاتنا</h2>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/fhfsbLHoIHqEOIOS.jpg" alt="حلويات"></div>
+    <div class="gallery-item"><img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/UahAoQqdDxSsmsRy.jpg" alt="حلويات"></div>
+    <div class="gallery-item"><img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/YkZqkCxTRkApOvqI.jpg" alt="حلويات"></div>
+    <div class="gallery-item"><img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/LSDchyidSKapNUqv.jpg" alt="حلويات"></div>
+    <div class="gallery-item"><img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/oNsqaWrcddigQDVL.jpeg" alt="حلويات"></div>
+    <div class="gallery-item"><img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/IeCAOJkBhGiQCLyW.jpg" alt="حلويات"></div>
+    <div class="gallery-item"><img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/BkFuJEFVpblbncJn.webp" alt="حلويات"></div>
+    <div class="gallery-item"><img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663480001836/TvwZvksPwDNyfgsa.jpg" alt="حلويات"></div>
+  </div>
+</section>
+
+<!-- ── CONTACT SECTION ── -->
+<section class="contact-section" id="contact">
+  <div class="contact-container">
+    <h2 class="contact-title">تواصل معنا للطلب والاستفسار</h2>
+    <div class="contact-info">
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div class="contact-label">اتصل بنا</div>
+        <a href="tel:+213550750684" class="contact-link">+213 550 750 684</a>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">💬</div>
+        <div class="contact-label">واتساب</div>
+        <a href="https://wa.me/213550750684?text=السلام عليكم، أريد الاستفسار عن حلويات الأفراح" class="contact-link">إرسال رسالة</a>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div class="contact-label">موقعنا</div>
+        <span class="contact-link">Avenue Zaabet Ramdane, Sétif</span>
+      </div>
+    </div>
+    <div class="hero-cta">
+      <a href="https://wa.me/213550750684?text=السلام عليكم" class="btn btn-primary">ابدأ الطلب الآن</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-info">
+      <div class="footer-section">
+        <h3>📞 تواصل معنا</h3>
+        <p><a href="tel:+213550750684">+213 550 750 684</a></p>
+        <p><a href="https://wa.me/213550750684">واتساب</a></p>
+      </div>
+      <div class="footer-section">
+        <h3>📍 موقعنا</h3>
+        <p>Avenue Zaabet Ramdane</p>
+        <p>Sétif, Algeria, 19000</p>
+      </div>
+      <div class="footer-section">
+        <h3>⏰ ساعات العمل</h3>
+        <p>السبت - الخميس: 8:00 - 20:00</p>
+        <p>الجمعة: 10:00 - 20:00</p>
+      </div>
+    </div>
+
+    <div class="footer-socials">
+      <a href="https://www.facebook.com/profile.php?id=100063481244613&sk=photos" target="_blank">Facebook</a>
+      <a href="https://wa.me/213550750684" target="_blank">WhatsApp</a>
+    </div>
+
+    <div class="footer-divider">
+      <p class="footer-copy">© 2025 حلويات الأفراح بادي — سطيف. جميع الحقوق محفوظة.</p>
+      <p class="footer-copy">تصميم احترافي لعرض وبيع الحلويات الجزائرية التقليدية الأصيلة</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
